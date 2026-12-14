@@ -1,6 +1,6 @@
 {
   "app": "PawPocket",
-  "updatedAt": "2026-12-04T09:46:11.769Z",
+  "updatedAt": "2026-12-14T12:17:01.231Z",
   "entries": {
     "2026-11-01": {
       "date": "2026-11-01",
@@ -175,6 +175,13 @@
       "totalAmount": 150,
       "note": "OT",
       "updatedAt": "2026-12-04T09:46:11.768Z"
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "expression": "75",
+      "totalAmount": 75,
+      "note": "OT",
+      "updatedAt": "2026-12-14T12:17:01.229Z"
     }
   }
 }
